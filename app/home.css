@@ -1,0 +1,13 @@
+.house{position:fixed;inset:0;overflow:hidden}
+.night{position:absolute;inset:0;width:100%;height:100%}
+.copy{position:absolute;left:clamp(1rem,6vw,5rem);top:clamp(1rem,9vh,6rem);max-width:30rem;text-shadow:0 2px 12px #000}
+.eyebrow{margin:0;color:var(--red);letter-spacing:.2em;text-transform:uppercase;font-size:.78rem}
+.copy h1{margin:.2rem 0 .6rem;font-weight:400;font-size:clamp(2.6rem,9vw,5.5rem);line-height:.95}
+.copy p{margin:.4rem 0;font-size:1.1rem}
+.cta{display:inline-block;margin:1rem 0;padding:.8rem 1.4rem;border:2px solid var(--ph);color:var(--ph);text-decoration:none;background:#0a0406cc;transition:background .2s,color .2s}
+.cta:hover,.cta:focus-visible{background:var(--ph);color:var(--bg)}
+.copy nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+.lit{animation:flick 3.2s infinite}.twinkle{animation:tw 4s infinite}
+@keyframes flick{0%,100%{opacity:1}45%{opacity:.82}50%{opacity:1}70%{opacity:.9}}
+@keyframes tw{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.lit,.twinkle{animation:none}}
