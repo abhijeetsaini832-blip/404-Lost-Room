@@ -168,34 +168,6 @@ lost-room/
 
 ---
 
-## 🚀 Run It Locally
-
-You need **Node.js 18.17 or newer** and **npm**.
-
-```bash
-# 1️⃣ Get the code
-git clone https://github.com/abhijeetsaini832-blip/404-Lost-Room.git
-cd 404-Lost-Room
-
-# 2️⃣ Install dependencies
-npm install
-
-# 3️⃣ Start the dev server
-npm run dev
-```
-
-Open **http://localhost:3000** 🎉 and then take a wrong turn: `http://localhost:3000/anything/missing`.
-
-### 📜 Scripts
-
-| Command | What it does |
-|---|---|
-| `npm run dev` | Development server with hot reload |
-| `npm run build` | Production build |
-| `npm start` | Run the production build |
-
----
-
 ## 🌐 Realtime Lights (Optional)
 
 Live visitors on the same broken URL appear as lights, using **Supabase Realtime broadcast**. It needs **no database table**, only a project's URL and anon key:
@@ -210,18 +182,6 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
 - Each visitor sends their light position about 12 times a second on a channel named after the URL path. Lights that go quiet for 4 seconds disappear.
 
 **Without these variables** everything still works. The 3 ghost lights keep the room alive, and the status shows `N other lights here`. 🛟
-
----
-
-## ☁️ Deploy to Vercel
-
-1. 📤 Push this repo to GitHub (keep `node_modules` and `.next` in `.gitignore`).
-2. 🔑 Log in at **vercel.com** with GitHub.
-3. ➕ **Add New → Project** and import this repo.
-4. ✅ Keep the defaults (Framework: **Next.js**, Root: `./`) and press **Deploy**.
-5. 🌍 In about a minute you get a public URL.
-
-No separate backend server is needed. 🎯
 
 ---
 
