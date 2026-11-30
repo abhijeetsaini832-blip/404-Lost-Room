@@ -27,8 +27,7 @@
 7. [🌐 Realtime Lights (Optional)](#-realtime-lights-optional)
 8. [♿ Accessibility](#-accessibility)
 9. [🧪 How to Test the 404](#-how-to-test-the-404)
-10. [🤖 AI Disclosure](#-ai-disclosure)
-11. [🙏 Credits](#-credits)
+10. [🙏 Credits](#-credits)
 
 ---
 
@@ -213,15 +212,6 @@ curl -I https://YOUR-SITE.vercel.app/about
 You can also open **DevTools → Network → Doc filter** and read the *Status* column. 🔍
 
 Other quick checks: 📏 resize to **360px**, ⌨️ play with the keyboard only, 🐢 turn on "reduce motion" in your OS and reload.
-
----
-
-## 🤖 AI Disclosure
-
-> ✏️ **Edit this section so it is true for your project.**
-
-- **Claude (Anthropic):** used for help with deployment steps (GitHub and Vercel) and for writing this README.
-- *Add here any other AI tool you used (for example ChatGPT, Copilot, Gemini) and what you used it for. If you used none for the code, say so clearly.*
 
 ---
 
