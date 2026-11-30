@@ -24,13 +24,11 @@
 4. [⚙️ How It Works (Under the Hood)](#️-how-it-works-under-the-hood)
 5. [🔢 How the Real 404 Status Works](#-how-the-real-404-status-works)
 6. [🗂️ Project Structure](#️-project-structure)
-7. [🚀 Run It Locally](#-run-it-locally)
-8. [🌐 Realtime Lights (Optional)](#-realtime-lights-optional)
-9. [☁️ Deploy to Vercel](#️-deploy-to-vercel)
-10. [♿ Accessibility](#-accessibility)
-11. [🧪 How to Test the 404](#-how-to-test-the-404)
-12. [🤖 AI Disclosure](#-ai-disclosure)
-13. [🙏 Credits](#-credits)
+7. [🌐 Realtime Lights (Optional)](#-realtime-lights-optional)
+8. [♿ Accessibility](#-accessibility)
+9. [🧪 How to Test the 404](#-how-to-test-the-404)
+10. [🤖 AI Disclosure](#-ai-disclosure)
+11. [🙏 Credits](#-credits)
 
 ---
 
@@ -234,8 +232,24 @@ Other quick checks: 📏 resize to **360px**, ⌨️ play with the keyboard only
 - 🎨 All visuals are drawn in code (canvas and CSS) and all sound is generated live. No external images, fonts or audio files are used.
 - 🏆 Made for the **haX.baby 404 Hackathon**.
 
+---
+
+## 👨‍💻 Author
+
 <div align="center">
 
-**👻 Lost? Count the other lights. Find three candles. Go home. 🏠**
+### **Abhijeet Saini**
+
+🛠️ Built *The Lost Room* for the **haX.baby 404 Hackathon**
+
+[![GitHub](https://img.shields.io/badge/GitHub-abhijeetsaini832--blip-181717?logo=github)](https://github.com/abhijeetsaini832-blip)
 
 </div>
+
+- 🐙 **GitHub:** [@abhijeetsaini832-blip](https://github.com/abhijeetsaini832-blip)
+- 📦 **Repository:** [404-Lost-Room](https://github.com/abhijeetsaini832-blip/404-Lost-Room)
+- 🌍 **Live site:** https://404-lost-room.vercel.app
+- 💼 **LinkedIn:** https://www.linkedin.com/in/abhijeet-saini-b0aaa3363
+- ✉️ **Email:** abhijeetsaini832@gmail.com
+
+> 👻 *Lost? Count the other lights. Find three candles. Go home.* 🏠
